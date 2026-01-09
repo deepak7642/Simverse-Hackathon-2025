@@ -37,3 +37,10 @@ The challenge is to design a **Generative AI–powered Human Sustainability Inte
 
 * Keep enhancing the dataset : adding more features which gives relevancy
 * Keep refining LLM's prompt for more actinable plans and many more to come....
+
+
+### **Deployment (Gradio UI) lookslike :-**
+
+<img width="450" height="480" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/d12ce781-ebf3-4b39-8bd6-f9a8a196eeb2" />
+
+
